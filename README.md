@@ -19,4 +19,4 @@ Proyecto de Unity 6 (URP) con una única escena, **Portal → Plaza → Torre**,
 - **Smartphone:** mitad izquierda = joystick flotante, mitad derecha = girar la cámara.
 
 ## Declaración de uso de IA y fuentes de terceros
-Se empleó un asistente de IA generativa como apoyo para generar y depurar los scripts, y para redactar y revisar la documentación. Las pruebas, capturas, videos y resultados fueron realizados y verificados por la autora. Paquetes de terceros: Unity (URP, Input System, TextMesh Pro), XR Interaction Toolkit y sus Starter Assets, OpenXR (perfil HTC Vive Controller).
+Se empleó un asistente de IA generativa como apoyo. Las pruebas, capturas, videos y resultados fueron realizados y verificados por la autora. Paquetes de terceros: Unity (URP, Input System, TextMesh Pro), XR Interaction Toolkit y sus Starter Assets, OpenXR (perfil HTC Vive Controller).
